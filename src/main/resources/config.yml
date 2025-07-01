@@ -1,104 +1,99 @@
-Database:
-  Enabled: false
-  Url: "mongodb://localhost:27017"
-  Db: "cave"
-MCL:
-  Url: "http://127.0.0.1"
-  Port: 8080
-  VerifyKey: "fill your key here"
-  QueryDelay: 40
-  QueryPeriod: 40
-Bot:
-  Enable: true
-  Debug: false
-  BotId: 114514
-  BanWord: |-
-    傻逼/true/120
-  BanLimit: 500
-  DetectLimit: 0.75
-  CountDown: 10
-  SpamMute: 600
-  TimeLimit: 1500
-  SignInTimeLimit: 64800000
-  MaxSignInCoin: 1000
-  CommandPrefix: "."
-  PutCaveCost: 500
-  BindTimeOut: 2400
-  ForceBind: true
-  RewardMultiplier: 150
-AutoReply:
-  Regex:
-    - "(为什么|为啥)(.*)"
-    - "(为什么|为啥)(.*)[呢捏啊]"
-  Reply:
-    - "你百度一下$(1)$(2)不就知道$(1)了吗"
-    - "你百度一下$(1)$(2)不就知道$(1)了吗"
-  Data:
-    # 第一个表示是否需要绑定，第二个表示是否执行命令
-    - "false/false"
-    - "false/false"
-Invitation:
-  CodeLength: 16
-Message:
-  Help: |-
-    测试下帮助QWQ
-    这个也是QWQ
-  NoPermission: |-
-    你没有权限QWQ！
-    试试其他的命令吧QWQ
-  BotNoPermission: |-
-    QAQ，我是个卑微的机器人，不敢禁言这个人呢QAQ
-  NoCommand: |-
-    啊哦，貌似没找到这个命令呢QWQ？
-    也许你可以尝试下.help来查看命令
-  NotANumber: |-
-    啊哦，貌似输入的不是个数字呢QAQ
-  InDeveloping: |-
-    貌似这个功能正在开发呢QWQ！
-    再等等吧QWQ！
-  Recall: |-
-    貌似你的发言触发了群主设置的规则QWQ？
-    所以被撤回啦QWQ！
-  OK: |-
-    操作成功完成QWQ！
-  Disabled: |-
-    功能未开启QAQ...
-  BindFailed: |-
-    &c貌似绑定失败了QAQ...再检查下你的&6玩家名&c和&6Token&c吧QWQ！
-  BindSuccessful: |-
-    &a绑定成功QWQ！
-  Requested: |-
-    申请成功QWQ！
-    请在游戏中使用{command}来完成绑定！
-  HasBind: |-
-    你的QQ已经绑定了{player}！
-    不能再绑定了QAQ！
-  DontSpam: |-
-    不要刷屏哦QWQ!
-  Balance: |-
-    你的余额：{eco}个W币QWQ！
-  Failed: |-
-    啊哦，貌似失败了QAQ！
-  SignInSucceed: |-
-    签到成功QWQ！你获得了{eco}个W币！
-  SignInFailed: |-
-    签到失败QAQ...再等等吧QWQ...
-  HasNoMoney: |-
-    余额不足QAQ...
-  HasNoBind: |-
-    你没有绑定账号QAQ...
-  NoBind: |-
-    这个人没有绑定账号QWQ！
-  QueryBind: |-
-    这个人绑定的账号是：{player}
-  BindNotice: |-
+database:
+  enabled: false
+  url: "mongodb://localhost:27017"
+  db_name: "cave"
+
+mirai:
+  url: "http://127.0.0.1"
+  port: 8080
+  verify_key: "fill your key here"
+  query_delay: 40
+  query_period: 40
+
+bot:
+  enable: true
+  debug: false
+  bot_id: 114514
+  sign_in_time_limit: 64800000
+  max_sign_in_coin: 1000
+  command_prefix: "."
+  put_cave_cost: 500
+  bind_time_out: 2400
+  force_bind: true
+  reward_multiplier: 150
+  api_key: "your key here"
+
+invitation:
+  code_length: 16
+
+messages:
+  help: |-
+    Tips：<>为必填 []为选填
+    ==--== 帮助列表 ==--==
+    .帮助 —— 查看此帮助列表
+    .绑定 查询 <QQ号/游戏名> —— 查询绑定情况
+    .绑定 <游戏名> —— 绑定游戏账号
+    .余额 增加 <QQ号> <余额> —— 增加 W币
+    .禁言 <QQ号> <时间> —— 禁言一个群成员
+    .回声洞 [投稿] —— 获取或投稿回声洞
+    .签到 —— 领取今天的 W币
+    .余额 —— 查看自己的 W币 余额
+    .一言 —— 获取每日一言
+    .你好 —— 向机器人打个招呼
+    .邀请 —— 获取邀请码
+    .邀请 接受 <邀请码> 接受邀请
+    .抽奖 <投资金额> —— 抽奖
+  no_permission: |-
+    你没有权限。
+  bot_no_permission: |-
+    机器人没有权限。
+  no_command: |-
+    找不到该命令。
+  not_a_number: |-
+    输入不是数字。
+  in_developing: |-
+    功能正在开发。
+  recall: |-
+    发言违反规则。
+  ok: |-
+    操作成功完成。
+  disabled: |-
+    功能未开启。
+  bind_failed: |-
+    &c绑定失败了。请检查你的&6玩家名&c和&6Token&c。
+  bind_successfully: |-
+    &a绑定成功。
+  requested: |-
+    申请成功。
+    请在游戏中使用 {command} 来完成绑定。
+  has_binding: |-
+    你的 QQ 已经绑定了{player}。
+  balance: |-
+    你的余额：{eco} 个 W 币。
+  failed: |-
+    操作失败。
+  sign_in_succeed: |-
+    签到成功。你获得了 {eco} 个 W 币。
+  sign_in_failed: |-
+    签到失败。未到签到时间。
+  has_no_money: |-
+    余额不足。
+  has_no_binding: |-
+    你没有绑定账号。
+  no_binding: |-
+    这个人没有绑定账号。
+  query_binding: |-
+    这个人绑定的账号是：{player}。
+  bind_notice: |-
     &c服务器开启了强制绑定账号，请先绑定
-  InvitationCode: |-
-    你的邀请码是：{code}
-  InvitationInfo: |-
-    {player}已经邀请了{times}个玩家！
-  InvitationAccept: |-
-    {inviter}成功邀请了{player} QWQ！
-    {inviter}已经邀请了{times}个玩家！
-  RewardDetail: |-
-    恭喜你获得了{reward}个W币 QWQ！
+  invitation_code: |-
+    你的邀请码是：{code}。
+  invitation_info: |-
+    {player} 已经邀请了 {times} 个玩家。
+  invitation_accept: |-
+    {inviter} 成功邀请了 {player}。
+    {inviter} 已经邀请了 {times} 个玩家！
+  reward_detail: |-
+    恭喜你获得了 {reward} 个 W 币。
+  incorrect_param: |-
+    参数错误。

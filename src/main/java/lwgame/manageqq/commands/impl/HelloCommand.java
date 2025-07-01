@@ -1,0 +1,12 @@
+package lwgame.manageqq.commands.impl;
+
+import lwgame.manageqq.commands.model.CommandContext;
+import lwgame.manageqq.commands.model.CommandResult;
+
+public class HelloCommand extends BaseCommand {
+
+    @Override
+    public CommandResult execute(CommandContext context) {
+        return CommandResult.success("你好QWQ！");
+    }
+}
