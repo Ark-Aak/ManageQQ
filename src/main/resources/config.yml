@@ -14,6 +14,7 @@ bot:
   enable: true
   debug: false
   bot_id: 114514
+  group_id: 1919810
   sign_in_time_limit: 64800000
   max_sign_in_coin: 1000
   command_prefix: "."
@@ -22,13 +23,25 @@ bot:
   force_bind: true
   reward_multiplier: 150
   api_key: "your key here"
+  warm_up: 1500000
+  shot_time: 600
+  shot_mute_time_min: 300
+  shot_mute_time_max: 1800
+  shot_money: 400
+  shot_money_multiplier: 2
+
+anticheat:
+  ignore_regex:
+    - "regex"
+  allowed_mods:
+    - "mod"
 
 invitation:
   code_length: 16
 
 messages:
   help: |-
-    Tips：<>为必填 []为选填
+    Tips: <>为必填 []为选填
     ==--== 帮助列表 ==--==
     .帮助 —— 查看此帮助列表
     .绑定 查询 <QQ号/游戏名> —— 查询绑定情况
@@ -69,7 +82,7 @@ messages:
   has_binding: |-
     你的 QQ 已经绑定了{player}。
   balance: |-
-    你的余额：{eco} 个 W 币。
+    你的余额: {eco} 个 W 币。
   failed: |-
     操作失败。
   sign_in_succeed: |-
@@ -83,11 +96,11 @@ messages:
   no_binding: |-
     这个人没有绑定账号。
   query_binding: |-
-    这个人绑定的账号是：{player}。
+    这个人绑定的账号是: {player}。
   bind_notice: |-
     &c服务器开启了强制绑定账号，请先绑定
   invitation_code: |-
-    你的邀请码是：{code}。
+    你的邀请码是: {code}。
   invitation_info: |-
     {player} 已经邀请了 {times} 个玩家。
   invitation_accept: |-

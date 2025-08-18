@@ -27,6 +27,10 @@ public class MiraiBotConfig {
         return ManageQQ.instance.getConfig().getLong("bot.bot_id");
     }
 
+    public static long getGroupId() {
+        return ManageQQ.instance.getConfig().getLong("bot.group_id");
+    }
+
     public static List<Long> getGroups() {
         return ManageQQ.instance.getConfig().getLongList("bot.groups");
     }
@@ -81,5 +85,29 @@ public class MiraiBotConfig {
 
     public static double getRewardMultiplier() {
         return ManageQQ.instance.getConfig().getDouble("bot.reward_multiplier");
+    }
+
+    public static long getWarmUp() {
+        return ManageQQ.instance.getConfig().getLong("bot.warm_up");
+    }
+
+    public static int getShotTime() {
+        return ManageQQ.instance.getConfig().getInt("bot.shot_time");
+    }
+
+    public static int getShotMuteTimeMin() {
+        return ManageQQ.instance.getConfig().getInt("bot.shot_mute_time_min");
+    }
+
+    public static int getShotMuteTimeMax() {
+        return ManageQQ.instance.getConfig().getInt("bot.shot_mute_time_max");
+    }
+
+    public static long getShotMoney() {
+        return ManageQQ.instance.getConfig().getLong("bot.shot_money");
+    }
+
+    public static double getShotMoneyMultiplier() {
+        return ManageQQ.instance.getConfig().getDouble("bot.shot_money_multiplier");
     }
 }

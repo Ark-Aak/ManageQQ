@@ -1,6 +1,7 @@
-package lwgame.manageqq.network;
+package lwgame.manageqq.network.http;
 
 import com.alibaba.fastjson2.JSONArray;
+import lwgame.manageqq.network.http.HttpResponse;
 
 public class MiraiApiResponse extends HttpResponse {
 

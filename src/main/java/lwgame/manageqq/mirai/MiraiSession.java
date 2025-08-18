@@ -1,6 +1,6 @@
 package lwgame.manageqq.mirai;
 
-import lwgame.manageqq.network.MiraiApiResponse;
+import lwgame.manageqq.network.http.MiraiApiResponse;
 import lwgame.manageqq.exception.BotNotFoundException;
 import lwgame.manageqq.exception.BotOfflineException;
 import lwgame.manageqq.exception.MiraiApiException;

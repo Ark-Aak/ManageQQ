@@ -76,7 +76,7 @@ public class ManageQQCommandExecutor implements TabExecutor {
         }
         List<String> res = new ArrayList<>();
         if (args.length == 1) {
-            if (args[0].equals(""))return commandList;
+            if (args[0].equals("")) return commandList;
             for (String cmd : commandList) {
                 if (cmd.startsWith(args[0])) {
                     res.add(cmd);

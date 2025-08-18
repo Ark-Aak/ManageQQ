@@ -2,8 +2,8 @@ package lwgame.manageqq.commands.impl;
 
 import lwgame.manageqq.commands.model.CommandContext;
 import lwgame.manageqq.commands.model.CommandResult;
-import lwgame.manageqq.network.HttpResponse;
-import lwgame.manageqq.network.HttpUtils;
+import lwgame.manageqq.network.http.HttpResponse;
+import lwgame.manageqq.network.http.HttpUtils;
 
 public class HitokotoCommand extends BaseCommand {
 

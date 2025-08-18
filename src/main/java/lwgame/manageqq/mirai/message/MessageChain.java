@@ -64,7 +64,7 @@ public class MessageChain {
         StringBuilder str = new StringBuilder();
         SystemLogger.debug("[消息链] 消息链转文本被调用");
         for (int i = 0; i < chain.size(); i++) {
-            SystemLogger.debug("[消息链] 当前处理消息链成员：" + i + "，类型 " + chain.get(i).getMessageType());
+            SystemLogger.debug("[消息链] 当前处理消息链成员: " + i + "，类型 " + chain.get(i).getMessageType());
             str.append(chain.get(i).getText());
         }
         return String.valueOf(str);

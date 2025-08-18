@@ -80,7 +80,7 @@ Message:
   DontSpam: |-
     不要刷屏哦QWQ!
   Balance: |-
-    你的余额：{eco}个W币QWQ！
+    你的余额: {eco}个W币QWQ！
   Failed: |-
     啊哦，貌似失败了QAQ！
   SignInSucceed: |-
@@ -94,7 +94,7 @@ Message:
   NoBind: |-
     这个人没有绑定账号QWQ！
   QueryBind: |-
-    这个人绑定的账号是：{player}
+    这个人绑定的账号是: {player}
   BindNotice: |-
     &c服务器开启了强制绑定账号，请先绑定
 ```

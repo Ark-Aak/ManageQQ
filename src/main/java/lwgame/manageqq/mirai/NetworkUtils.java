@@ -2,10 +2,10 @@ package lwgame.manageqq.mirai;
 
 import com.alibaba.fastjson2.JSONObject;
 import lwgame.manageqq.mirai.enums.MiraiApiEndpoint;
-import lwgame.manageqq.network.MiraiApiResponse;
+import lwgame.manageqq.network.http.MiraiApiResponse;
 import lwgame.manageqq.config.MiraiBotConfig;
 import lwgame.manageqq.mirai.message.MessageChain;
-import lwgame.manageqq.network.HttpUtils;
+import lwgame.manageqq.network.http.HttpUtils;
 
 public class NetworkUtils {
 
@@ -65,22 +65,12 @@ public class NetworkUtils {
         );
     }
 
-    public static MiraiApiResponse getQueuedMessage(MiraiSession session, int count) {
+    public static MiraiApiResponse getAllQueuedMessage(MiraiSession session) {
         return new MiraiApiResponse(
                 HttpUtils.sendGet(
                         MiraiBotConfig.getMiraiApi(MiraiApiEndpoint.FETCH_MESSAGE.getPath()),
                         "sessionKey=" + session.sessionKey
-                        + "&count=" + count
-                )
-        );
-    }
-
-    public static MiraiApiResponse getAllQueueMessage(MiraiSession session) {
-        return new MiraiApiResponse(
-                HttpUtils.sendGet(
-                        MiraiBotConfig.getMiraiApi(MiraiApiEndpoint.FETCH_MESSAGE.getPath()),
-                        "sessionKey=" + session.sessionKey
-                                + "&count=" + String.valueOf(getQueueMessageCount(session).getData())
+                                + "&count=" + getQueueMessageCount(session).getData()
                 )
         );
     }

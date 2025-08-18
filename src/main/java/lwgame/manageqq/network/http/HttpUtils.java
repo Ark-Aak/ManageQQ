@@ -1,6 +1,7 @@
-package lwgame.manageqq.network;
+package lwgame.manageqq.network.http;
 
 import lwgame.manageqq.SystemLogger;
+import lwgame.manageqq.network.http.HttpResponse;
 import org.jetbrains.annotations.Nullable;
 
 import java.io.BufferedReader;
@@ -53,7 +54,7 @@ public class HttpUtils {
             }
         }
         String resString = result.toString();
-        SystemLogger.debug("[网络请求] GET 结果：" + resString);
+        SystemLogger.debug("[网络请求] GET 结果: " + resString);
         return new HttpResponse(resString);
     }
     /**
@@ -65,7 +66,7 @@ public class HttpUtils {
      */
     public static HttpResponse sendPost(String url, String param, @Nullable String authorized) {
         SystemLogger.debug("[网络请求] 发送 POST 请求到 " + url);
-        SystemLogger.debug("[网络请求] 携带数据：" + param);
+        SystemLogger.debug("[网络请求] 携带数据: " + param);
         PrintWriter out = null;
         BufferedReader in = null;
         StringBuilder result = new StringBuilder();
@@ -104,7 +105,7 @@ public class HttpUtils {
             }
         }
         String resString = result.toString();
-        SystemLogger.debug("[网络请求] POST 结果：" + resString);
+        SystemLogger.debug("[网络请求] POST 结果: " + resString);
         return new HttpResponse(resString);
     }
 

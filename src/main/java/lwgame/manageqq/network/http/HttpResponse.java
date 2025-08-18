@@ -1,4 +1,4 @@
-package lwgame.manageqq.network;
+package lwgame.manageqq.network.http;
 
 import com.alibaba.fastjson2.JSON;
 import com.alibaba.fastjson2.JSONObject;

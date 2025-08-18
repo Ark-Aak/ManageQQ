@@ -3,7 +3,7 @@ package lwgame.manageqq.mirai;
 import com.alibaba.fastjson2.JSONArray;
 import com.alibaba.fastjson2.JSONObject;
 import lwgame.manageqq.mirai.enums.MiraiApiCode;
-import lwgame.manageqq.network.MiraiApiResponse;
+import lwgame.manageqq.network.http.MiraiApiResponse;
 import lwgame.manageqq.mirai.message.MessageChain;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
@@ -45,14 +45,14 @@ public class MiraiBotManager {
         for (Object botId : data) {
             long bid = Long.parseLong(String.valueOf(botId));
             if (bid < 0) {
-                SystemLogger.info("奇怪的 Bug 出现了：BotId = " + bid);
+                SystemLogger.info("奇怪的 Bug 出现了: BotId = " + bid);
                 bid = 4294967296L + bid;
                 SystemLogger.info("修正为 BotId = " + bid);
             }
             loginBot.add(bid);
         }
-        SystemLogger.info("解析完成，登录 QQ 号数量：" + data.size());
-        SystemLogger.info("登录的机器人：");
+        SystemLogger.info("解析完成，登录 QQ 号数量: " + data.size());
+        SystemLogger.info("登录的机器人: ");
         for (long val : loginBot) {
             SystemLogger.info(String.valueOf(val));
         }
